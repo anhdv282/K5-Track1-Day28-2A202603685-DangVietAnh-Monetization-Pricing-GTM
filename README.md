@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Đặng Việt Anh
+- Mã học viên: 2A202603685
+- Lớp: K5 · Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ quỹ lương ca tối (18 triệu mỗi tháng), theo mỗi cuộc hội thoại tư vấn hoàn thành, 5.800đ mỗi cuộc.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, chi phí 1.821đ mỗi cuộc xong, giá 5.800đ, biên lãi gộp 68,6% và chỉ gãy khi containment tụt dưới 54,9% (hiện 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Trên Zalo OA lúc 21h qua đối tác EduManager (ngân sách CAC gấp 4,0 lần chi phí bán trực tiếp); tin vì chỉ trả lời từ tài liệu của trung tâm, đọc lại 5% hội thoại và cho xuất dữ liệu.
 
 | Phần | Ở đâu |
 |---|---|
